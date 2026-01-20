@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>M.N.S.L Samyuktha – Embedded & Automotive Portfolio</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #f4f4f4;
+      color: #222;
+    }
+
+    header {
+      background-color: #0b3d91;
+      color: white;
+      padding: 50px 20px;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5em;
+    }
+
+    header p {
+      font-size: 1.2em;
+      margin-top: 10px;
+    }
+
+    section {
+      max-width: 900px;
+      margin: 50px auto;
+      padding: 0 20px;
+    }
+
+    h2 {
+      color: #0b3d91;
+      margin-bottom: 15px;
+    }
+
+    h3 {
+      color: #222;
+      margin-bottom: 10px;
+    }
+
+    .project {
+      background: white;
+      padding: 20px;
+      margin-bottom: 40px;
+      box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+      border-radius: 10px;
+    }
+
+    .project img, .project video {
+      max-width: 100%;
+      border-radius: 8px;
+      margin-top: 10px;
+    }
+
+    .skills ul, .contact ul {
+      list-style: none;
+      padding: 0;
+    }
+
+    .skills li, .contact li {
+      background: #e0e0e0;
+      display: inline-block;
+      padding: 8px 15px;
+      margin: 5px 5px 0 0;
+      border-radius: 5px;
+    }
+
+    .button {
+      display: inline-block;
+      background-color: #0b3d91;
+      color: white;
+      padding: 12px 25px;
+      text-decoration: none;
+      border-radius: 5px;
+      margin-top: 15px;
+    }
+
+    footer {
+      background-color: #222;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 50px;
+    }
+
+    .confidential {
+      color: #b71c1c;
+      font-weight: bold;
+      margin-top: 15px;
+    }
+
+    .placeholder {
+      background: #e0e0e0;
+      padding: 20px;
+      border-radius: 8px;
+      text-align: center;
+      font-style: italic;
+      color: #555;
+      margin-top: 10px;
+    }
+
+  </style>
+</head>
+<body>
+
+  <!-- Header / Landing Page -->
+  <header>
+    <h1>M.N.S.L Samyuktha</h1>
+    <p>Embedded & Automotive Software Engineer</p>
+    <p>Designing and developing embedded systems and automotive software solutions.</p>
+    <a href="#projects" class="button">Explore Projects</a>
+  </header>
+
+  <!-- About Me Section -->
+  <section id="about">
+    <h2>About Me</h2>
+    <p>I am an Embedded / Automotive Software Engineer with experience in:</p>
+    <ul>
+      <li>Embedded firmware development</li>
+      <li>FreeRTOS-based systems</li>
+      <li>Automotive ASPICE processes (SWE 1–4)</li>
+      <li>Static code analysis and safety standards</li>
+    </ul>
+    <h3>Skills & Tools</h3>
+    <div class="skills">
+      <ul>
+        <li>C / C++</li>
+        <li>FreeRTOS</li>
+        <li>RS232</li>
+        <li>SD Booting</li>
+        <li>IRS Configuration Tool</li>
+        <li>Polarion</li>
+        <li>Polyspace</li>
+        <li>MISRA-C</li>
+        <li>VectorCAST</li>
+      </ul>
+    </div>
+    
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2>Projects</h2>
+
+    <!-- Project 1 -->
+    <div class="project">
+      <h3>Honeywell Notifier Fire Panel</h3>
+      <p><strong>Role:</strong> Embedded Firmware & Hardware Integration</p>
+      <p><strong>Overview:</strong> Reliable communication between fire sensors and notifier panel using FreeRTOS.</p>
+      <p><strong>Key Concepts:</strong></p>
+      <ul>
+        <li>Multi-threaded FreeRTOS design</li>
+        <li>Sensor data acquisition & panel updates</li>
+        <li>RS232 panel-to-panel communication</li>
+        <li>Caching, auto-learning, acknowledgment mechanisms</li>
+      </ul>
+      <p><strong>My Contributions:</strong></p>
+      <ul>
+        <li>Implemented threads for sensor & panel handling</li>
+        <li>Firmware testing in SD card mock mode</li>
+        <li>Loaded firmware into Embedded Linux & panel hardware</li>
+      </ul>
+      <p><strong>Technologies & Tools:</strong> FreeRTOS, Embedded C, Embedded Linux, RS232, IRS Configuration Tool</p>
+      <div class="confidential">⚠️ No proprietary code is included. All content demonstrates skills and concepts.</div>
+      <!-- Images / Video -->
+      <img src="imageshoneywell_panel1.jpg" alt="Honeywell Panel Setup">
+	   <img src="imageshoneywell_panel2.jpg" alt="Honeywell Panel Setup 2">
+	    <img src="imageshoneywell_panel3.jpg" alt="Honeywell Panel Setup 3">
+		<img src="imageshoneywell_panel4.jpg" alt="Honeywell Panel Setup 3">
+		<img src="imageshoneywell_panel5.jpg" alt="Honeywell Panel Setup 3">
+		<img src="imageshoneywell_panel6.jpg" alt="Honeywell Panel Setup 3">
+		<img src="imageshoneywell_panel7.jpg" alt="Honeywell Panel Setup 3">
+		<img src="imageshoneywell_panel8.jpg" alt="Honeywell Panel Setup 3">
+		
+		
+      <video controls>
+        <source src=honeywell_demo.mp4" type="video/mp4">
+        
+      </video>
+    </div>
+
+    <!-- Project 2 -->
+    <div class="project">
+      <h3>Audippe – Volvo Project (BorgWarner ODC)</h3>
+      <p><strong>Role:</strong> Automotive Software Engineer (ASPICE SWE 1–4)</p>
+      <p><strong>Overview:</strong> Automotive software development following ASPICE SWE 1–4 lifecycle.</p>
+      <p><strong>Responsibilities:</strong></p>
+      <ul>
+        <li>Requirement Analysis (SWE-1)</li>
+        <li>Requirement Traceability (SWE-2)</li>
+        <li>Enterprise Architecture support (SWE-3)</li>
+        <li>Software Detailed Design (SWE-4)</li>
+      </ul>
+      <p><strong>Tools & Standards:</strong> Polarion, Polyspace, MISRA-C, VectorCAST (unit testing)</p>
+      <p><strong>Additional Exposure:</strong> HIL integration, Vector CANoe test bench, basic AUTOSAR training</p>
+      <div class="confidential">⚠️ No proprietary code is included. All content demonstrates skills and concepts.</div>
+      <!-- Placeholder for media -->
+      <div class="placeholder">No images or video available for this project. Focus is on responsibilities, tools, and outcomes.</div>
+    </div>
+    
+  </section>
+
+  
+
+  <footer>
+    &copy; 2026 M.N.S.L Samyuktha. All rights reserved.
+  </footer>
+
+</body>
+</html>
